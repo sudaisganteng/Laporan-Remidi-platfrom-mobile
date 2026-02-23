@@ -1,0 +1,9 @@
+<resources>
+
+    <style name="Theme.NotesApp" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#D0BCFF</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+</resources>

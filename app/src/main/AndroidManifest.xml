@@ -1,0 +1,33 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sudais.notesapp">
+
+    <application
+        android:allowBackup="true"
+        android:label="NotesApp"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NotesApp">
+
+        <!-- Launcher WAJIB exported=true -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <!-- Internal activity → exported=false -->
+        <activity
+            android:name=".AddNoteActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".EditNoteActivity"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>
